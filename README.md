@@ -38,6 +38,7 @@ Extensions and integrations that add new capabilities to Paperclip.
 - [paperclip-plugin-discord](https://github.com/mvanhorn/paperclip-plugin-discord) - Bidirectional Discord integration: notifications, slash commands, and community intelligence.
 - [paperclip-plugin-github-issues](https://github.com/mvanhorn/paperclip-plugin-github-issues) - Bidirectional GitHub Issues sync for Paperclip.
 - [paperclip-plugin-linear](https://github.com/Oldharlem/paperclip-linear-plugin) - Bidirectional Linear sync for Paperclip — issue sync, comments, status mirroring, webhooks, and an agent tool. [npm](https://www.npmjs.com/package/@oldharlem/paperclip-plugin-linear)
+- [paperclip-plugin-opazu](https://github.com/borys-ctrl/opazu-check/tree/main/paperclip/plugin) - Agent tools to check whether ChatGPT, Gemini, Perplexity, Claude and Grok recommend your product, see who they name instead, get next steps, and re-check, with a per-company cost limit.
 - [paperclip-plugin-slack](https://github.com/mvanhorn/paperclip-plugin-slack) - Slack notifications plugin — posts to Slack when issues are created, completed, or need approval.
 - [paperclip-plugin-telegram](https://github.com/mvanhorn/paperclip-plugin-telegram) - Telegram notifications plugin — posts to Telegram when issues are created, completed, or need approval.
 - [paperclip-plugin-writbase](https://github.com/Writbase/paperclip-plugin-writbase) - Bidirectional sync between Paperclip issues and WritBase tasks with webhook-driven updates and periodic reconciliation.
@@ -48,6 +49,7 @@ Extensions and integrations that add new capabilities to Paperclip.
 Bots, bundles, and helper tools for the Paperclip ecosystem.
 
 - [oh-my-paperclip](https://github.com/gsxdsm/oh-my-paperclip) - The go-to bundle of Paperclip plugins.
+- [AI Search Marketing Team](https://github.com/borys-ctrl/opazu-check/tree/main/paperclip/company) - Importable company (Head of Growth, AI Visibility Analyst, Web Engineer, Content Writer, Outreach Specialist) that gets a product recommended by AI assistants.
 - [paperclip-discord-bot](https://github.com/rekon307/paperclip-discord-bot) - Discord bot for the Paperclip community — GitHub OAuth contributor roles and daily AI summaries.
 - [paperclip-mcp](https://github.com/wizarck/paperclip-mcp) - MCP server that exposes the Paperclip REST API as tools for Claude Code and Claude Desktop.
 
