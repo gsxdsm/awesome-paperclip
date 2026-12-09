@@ -47,6 +47,7 @@ Extensions and integrations that add new capabilities to Paperclip.
 
 Bots, bundles, and helper tools for the Paperclip ecosystem.
 
+- [Aidelly](https://www.aidelly.ai/mcp) - Remote MCP for agent-run social media: draft, schedule and publish to 11 networks with approval.
 - [oh-my-paperclip](https://github.com/gsxdsm/oh-my-paperclip) - The go-to bundle of Paperclip plugins.
 - [paperclip-discord-bot](https://github.com/rekon307/paperclip-discord-bot) - Discord bot for the Paperclip community — GitHub OAuth contributor roles and daily AI summaries.
 - [paperclip-mcp](https://github.com/wizarck/paperclip-mcp) - MCP server that exposes the Paperclip REST API as tools for Claude Code and Claude Desktop.
